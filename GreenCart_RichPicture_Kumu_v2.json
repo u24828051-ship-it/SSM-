@@ -1,0 +1,247 @@
+{
+  "version": "1.0",
+  "elements": [
+
+    {
+      "id": "kabelo",
+      "label": "Kabelo (Admin/Founder)",
+      "type": "Actor",
+      "image": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f468-200d-1f4bc.svg",
+      "description": "STICK FIGURE: Man in shirt, arms wide open, big smile. Speech bubble: 'Fresh food, fair prices for ALL!' Thought cloud above head shows a laptop dashboard. He stands at the centre of the map — the orchestrator. Emotion: PROUD & VISIONARY. Rough sketch notes around him: 'approves farmers', 'monitors daily dashboard', 'manages zones & reports'.",
+      "tags": ["actor", "admin"],
+      "emotion": "proud",
+      "worldview": "Technology can empower communities and support local economies",
+      "concerns": "Platform growth and operational complexity",
+      "zachman_who": "Platform owner and administrator",
+      "zachman_why": "Bridge the gap between farmers and urban consumers"
+    },
+
+    {
+      "id": "thandi",
+      "label": "Thandi & Farmers",
+      "type": "Actor",
+      "image": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f9d1-200d-1f33e.svg",
+      "description": "STICK FIGURE: Woman with a wide-brimmed hat and a basket of vegetables. She is frowning slightly — stressed. A clock drawn next to her head shows the CONFIRMATION WINDOW ticking down. Speech bubble: 'I only have enough spinach and carrots — NOT the tomatoes!' A rough pile of boxes labelled 'my produce' sits beside her. Red scribbled cloud: 'Stock running out!'. Emotion: ANXIOUS & HARDWORKING.",
+      "tags": ["actor", "farmer"],
+      "emotion": "anxious",
+      "worldview": "I need consistent, fair access to markets for my produce",
+      "concerns": "Stock shortages, tight confirmation windows, uncertain income",
+      "zachman_who": "Local small-scale farmers",
+      "zachman_where": "Hammanskraal and outskirts of Pretoria"
+    },
+
+    {
+      "id": "lerato",
+      "label": "Lerato & Customers",
+      "type": "Actor",
+      "image": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f469-200d-1f4bb.svg",
+      "description": "STICK FIGURE: Woman on a couch, holding a phone (drawn as a rectangle in her hand). Big happy eyes — excited. Speech bubble: 'I want FRESH farm produce at my door by tomorrow morning!' Rough drawing of a phone screen showing a basket with vegetables. A small house and office building drawn nearby labelled 'Hatfield' and 'Menlyn' (her two delivery addresses). Emotion: HAPPY & EXPECTANT. Worry cloud: 'What if my item is unavailable? :('",
+      "tags": ["actor", "customer"],
+      "emotion": "happy-but-worried",
+      "worldview": "I deserve fresh affordable food without going to the supermarket",
+      "concerns": "Delivery delays, item unavailability, damaged goods",
+      "zachman_who": "Urban consumers in Pretoria",
+      "zachman_where": "Hatfield apartment, Menlyn office"
+    },
+
+    {
+      "id": "sipho",
+      "label": "Sipho & Drivers",
+      "type": "Actor",
+      "image": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f69a.svg",
+      "description": "STICK FIGURE: Man standing next to a rough sketch of a delivery van (rectangle with two circles for wheels, 'GreenCart' written on the side). He holds a barcode scanner (small rectangle in hand). Frowning at the van — it is FULL. Speech bubble: 'The system says I am overloaded — must redistribute two orders!' A rough route map drawn with arrows between farm icons. Emotion: STRESSED & FOCUSED. Warning scribble: 'Cannot exceed vehicle capacity!'",
+      "tags": ["actor", "driver"],
+      "emotion": "stressed",
+      "worldview": "I just want a clear route and manageable load every morning",
+      "concerns": "Vehicle capacity limits, route complexity, collecting from multiple farms",
+      "zachman_who": "Delivery drivers at GreenCart logistics hub",
+      "zachman_where": "GreenCart logistics hub, Pretoria delivery zones"
+    },
+
+    {
+      "id": "new_farmer",
+      "label": "New farmer applicant",
+      "type": "Actor",
+      "image": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f9d1-200d-1f33e.svg",
+      "description": "STICK FIGURE: Small eager figure with hand raised. Speech bubble: 'I want to join GreenCart and sell my produce!' Arrow pointing to Admin dashboard with label 'Apply → reviewed → approved'. Emotion: HOPEFUL.",
+      "tags": ["actor", "farmer"],
+      "emotion": "hopeful",
+      "worldview": "GreenCart gives me a consistent market I have never had before",
+      "concerns": "Slow approval process, uncertainty about listing requirements"
+    },
+
+    {
+      "id": "order_mgmt",
+      "label": "Order management",
+      "type": "Process",
+      "image": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f6d2.svg",
+      "description": "ROUGH BOX labelled 'Order management'. Inside: a scribbled shopping cart, a tick for minimum value check, and a clock for delivery slot selection. Arrows pointing IN from Lerato (browse & add to cart) and OUT to Payment (checkout confirmed). Small note scrawled: 'Groups items by supplier behind the scenes'. Connected to: Product catalogue, Payments, Notifications.",
+      "tags": ["system", "process"],
+      "business_rule": "Orders must meet minimum value before checkout",
+      "zachman_how": "Cart, browse, checkout, delivery slot selection, order confirmation"
+    },
+
+    {
+      "id": "product_cat",
+      "label": "Product catalogue",
+      "type": "Process",
+      "image": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f96c.svg",
+      "description": "ROUGH BOX labelled 'Product catalogue'. Inside: scribbled list of vegetables with farm names next to them — 'Spinach: Thandi, Hammanskraal'. A real-time stock counter drawn as a tally. Arrow IN from Thandi (updates stock). Arrow OUT to Lerato (she can see what is available). Note scrawled: 'Each product tells a story — farm, harvest date, certification'.",
+      "tags": ["system", "process"],
+      "zachman_what": "Products, stock levels, pricing, farm traceability data",
+      "zachman_how": "Real-time stock updates by farmers, product listings and pricing"
+    },
+
+    {
+      "id": "delivery",
+      "label": "Delivery & routing",
+      "type": "Process",
+      "image": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f5fa.svg",
+      "description": "ROUGH BOX labelled 'Delivery & routing'. Inside: a messy hand-drawn map with dotted lines between farm icons and house icons — the optimised route. A small van icon with a weight scale next to it labelled 'capacity monitor'. Arrow IN from Sipho (logs in, scans items). Arrow OUT to Lerato (real-time tracking updates). Scrawled note: 'Auto-redistributes if Sipho is overloaded!'",
+      "tags": ["system", "process"],
+      "business_rule": "Deliveries limited to defined service areas. Drivers cannot exceed vehicle capacity.",
+      "zachman_how": "Route optimisation, item scanning, real-time status updates, vehicle capacity monitoring"
+    },
+
+    {
+      "id": "payments",
+      "label": "Payments",
+      "type": "Process",
+      "image": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4b3.svg",
+      "description": "ROUGH BOX labelled 'Payments'. Inside: a EFT receipt drawn roughly, a wallet icon with a credit symbol. Arrow IN from Lerato (pays via EFT). Arrow OUT with a THICK RED CROSS labelled 'Payouts to farmers/drivers = OUT OF SCOPE'. Small lightning bolt drawn: 'Instant processing'. Scrawled business rule: 'Must be FULLY PAID before farmer is notified!'",
+      "tags": ["system", "process"],
+      "business_rule": "Orders must be fully paid before farmer is notified. Payouts to farmers and drivers are OUT OF SCOPE.",
+      "zachman_what": "EFT payments, wallet credits, digital invoices, transaction records"
+    },
+
+    {
+      "id": "feedback",
+      "label": "Feedback & complaints",
+      "type": "Process",
+      "image": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4ac.svg",
+      "description": "ROUGH BOX labelled 'Feedback & complaints'. Inside: a star rating (hand-drawn stars, 4/5), an angry face in a speech bubble, and a clock labelled '24 hrs'. Lerato's stick figure points an arrow at this box labelled 'One item was damaged!'. Arrow OUT to Admin labelled 'Review initiated'. Scrawled note: 'May result in refund or replacement'.",
+      "tags": ["system", "process"],
+      "business_rule": "Complaints must be logged within 24 hours of delivery",
+      "zachman_how": "Post-delivery rating, complaint logging, review initiation, refund/replacement"
+    },
+
+    {
+      "id": "notifications",
+      "label": "Notifications",
+      "type": "Process",
+      "image": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4f1.svg",
+      "description": "ROUGH BOX labelled 'Notifications'. Inside: a rough phone with SMS, email envelope, and bell icon drawn messy. Arrows OUT to Lerato (order confirmation), Thandi (order alert), Sipho (route assigned). Note: 'Lerato gets a buzz just before Sipho arrives at her door!'",
+      "tags": ["system", "process"],
+      "zachman_how": "SMS, email, push notifications for confirmations, tracking, and delivery alerts"
+    },
+
+    {
+      "id": "admin_dash",
+      "label": "Admin dashboard",
+      "type": "Process",
+      "image": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4ca.svg",
+      "description": "ROUGH BOX labelled 'Admin dashboard'. Inside: a tiny bar chart, a list of farmer names with ticks, and a map of delivery zones (scribbled circles). Kabelo's stick figure stands over it with a magnifying glass. Arrows in from all processes. Daily and weekly report icons drawn as folded paper sheets.",
+      "tags": ["system", "process"],
+      "zachman_how": "Monitor operations, approve farmers, manage zones, generate daily and weekly reports"
+    },
+
+    {
+      "id": "biz_rules",
+      "label": "Business rules",
+      "type": "Constraint",
+      "image": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4cb.svg",
+      "description": "ROUGH STICKY NOTE shape with jagged torn edges. Written messily inside: 1. Min order value ✓  2. Pay before farmer notified ✓  3. Farmer confirms in fixed window ✓  4. Delivery in defined zones only ✓  5. Complaints within 24 hrs ✓  6. No exceeding vehicle capacity ✓. A finger pointing at it with label: 'The rules that keep GreenCart fair!'",
+      "tags": ["constraint"],
+      "zachman_why": "Rules that maintain fairness, efficiency and trust across the platform"
+    },
+
+    {
+      "id": "reports",
+      "label": "Operational reports",
+      "type": "Output",
+      "image": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4c8.svg",
+      "description": "ROUGH FOLDED PAPER drawing. Two sections drawn inside: 'Daily' with a list (order summary, delivery performance) and 'Weekly' with a bar chart sketch (farmer earnings, satisfaction, popular products). Arrow from Admin dashboard to this with label 'auto-generated'.",
+      "tags": ["output"],
+      "zachman_what": "Daily order summary, delivery performance report, weekly farmer earnings, customer satisfaction trends"
+    },
+
+    {
+      "id": "out_of_scope",
+      "label": "Out of scope: payouts",
+      "type": "OutOfScope",
+      "image": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/274c.svg",
+      "description": "A rough box with a BIG RED X drawn through it. Inside the crossed box: 'Payments TO farmers' and 'Payments TO drivers'. A thick dashed border around it labelled: 'NOT part of this system'. An arrow from Payments process pointing here with label 'excluded from scope'.",
+      "tags": ["constraint", "out-of-scope"]
+    },
+
+    {
+      "id": "tension_stock",
+      "label": "Tension: stock shortages",
+      "type": "Tension",
+      "image": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4a5.svg",
+      "description": "MESSY SCRIBBLED CLOUD shape in red. Inside: a sad face next to an empty basket. Arrows pointing at Thandi (she feels it) and Order management (partial fulfilment triggered). Text scrawled: 'Thandi can only send HALF the tomatoes — Lerato gets a notification and wallet credit'. This creates a chain reaction in the system.",
+      "tags": ["tension"]
+    },
+
+    {
+      "id": "tension_delay",
+      "label": "Tension: delivery delays",
+      "type": "Tension",
+      "image": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f621.svg",
+      "description": "MESSY SCRIBBLED CLOUD in red. Inside: an angry face and a clock with question marks. Arrows pointing at Lerato (frustrated customer) and Sipho (pressure on driver). Scrawled: 'Multiple farm collections + traffic = delays'. Customer satisfaction at risk. Connects to Delivery & routing process.",
+      "tags": ["tension"]
+    },
+
+    {
+      "id": "tension_confirm",
+      "label": "Tension: confirmation window",
+      "type": "Tension",
+      "image": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/23f0.svg",
+      "description": "MESSY CLOUD with a ticking clock drawn inside. Thandi's stick figure with sweat drops. Scrawled: 'Must confirm OR reject in fixed time or order auto-cancels!' This creates stress and potential lost revenue for the farmer. Arrow to Product catalogue.",
+      "tags": ["tension"]
+    },
+
+    {
+      "id": "tension_capacity",
+      "label": "Tension: vehicle overload",
+      "type": "Tension",
+      "image": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f4a6.svg",
+      "description": "MESSY CLOUD with a van drawn straining under too many boxes (boxes piled high, van sinking). Sipho sweating next to it. Scrawled: 'System auto-redistributes but this adds complexity to routing!' Arrow to Delivery & routing and Sipho.",
+      "tags": ["tension"]
+    }
+  ],
+
+  "connections": [
+    {"id": "c1",  "from": "thandi",      "to": "product_cat",   "label": "Lists products, updates stock in real time",     "type": "data-flow",     "description": "DRAWN AS: thick arrow from Thandi's basket to the Product catalogue box. Label written in rough handwriting. Thandi's hand is shown pushing vegetables into the system."},
+    {"id": "c2",  "from": "product_cat", "to": "thandi",        "label": "Order notification received",                    "type": "notification",  "description": "DRAWN AS: dashed arrow back to Thandi. A phone buzzing icon on the arrow. Thandi's expression changes to alert/focused."},
+    {"id": "c3",  "from": "lerato",      "to": "order_mgmt",    "label": "Browses catalogue, adds to cart, checks out",    "type": "data-flow",     "description": "DRAWN AS: arrow from Lerato's phone to the Order management box. Phone screen shows vegetables in a cart."},
+    {"id": "c4",  "from": "order_mgmt",  "to": "lerato",        "label": "Order confirmation + estimated delivery time",   "type": "notification",  "description": "DRAWN AS: dashed return arrow to Lerato. She is shown smiling, reading SMS on her phone."},
+    {"id": "c5",  "from": "notifications","to": "lerato",       "label": "SMS, email, push — tracks delivery live",        "type": "notification",  "description": "DRAWN AS: wavy arrow (to show wireless signal) from notification box to Lerato. Bell icon and phone icon on arrow."},
+    {"id": "c6",  "from": "notifications","to": "thandi",       "label": "New order alert sent to farmer",                 "type": "notification",  "description": "DRAWN AS: wavy dashed arrow to Thandi. Bell icon. Thandi looks at phone with wide eyes."},
+    {"id": "c7",  "from": "notifications","to": "sipho",        "label": "Assigned route and collection schedule",         "type": "notification",  "description": "DRAWN AS: wavy dashed arrow to Sipho. Map icon on arrow. Sipho looks at route on device."},
+    {"id": "c8",  "from": "lerato",      "to": "feedback",      "label": "Rates experience, logs complaint about damage",  "type": "data-flow",     "description": "DRAWN AS: arrow from Lerato (frowning, holding damaged item) to Feedback box. Angry face scribbled on arrow."},
+    {"id": "c9",  "from": "sipho",       "to": "delivery",      "label": "Logs in, scans items at each farm, updates status","type": "data-flow",   "description": "DRAWN AS: Sipho's arrow goes FROM farm TO farm (zigzag path) ending at Delivery box. Barcode scanner drawn on arrow."},
+    {"id": "c10", "from": "delivery",    "to": "sipho",         "label": "Optimised route assigned each morning",          "type": "notification",  "description": "DRAWN AS: dashed arrow. A map with dots connected by lines on the arrow label. Sipho looks relieved."},
+    {"id": "c11", "from": "kabelo",      "to": "admin_dash",    "label": "Monitors and manages platform daily",            "type": "data-flow",     "description": "DRAWN AS: Kabelo leaning over a dashboard screen (rough rectangle with charts drawn inside). Arrow shows him scrolling and approving."},
+    {"id": "c12", "from": "admin_dash",  "to": "kabelo",        "label": "Reports and alerts surface to him",              "type": "notification",  "description": "DRAWN AS: dashed return arrow. Papers flying out of dashboard at Kabelo. He looks satisfied."},
+    {"id": "c13", "from": "order_mgmt",  "to": "product_cat",   "label": "Checks real-time stock availability",            "type": "internal",      "description": "DRAWN AS: thin internal arrow inside the system boundary."},
+    {"id": "c14", "from": "product_cat", "to": "delivery",      "label": "Confirmed order items passed to logistics",      "type": "internal",      "description": "DRAWN AS: thin internal arrow. A checklist icon."},
+    {"id": "c15", "from": "delivery",    "to": "payments",      "label": "Delivery confirmed — release of payment record", "type": "internal",      "description": "DRAWN AS: thin internal arrow with a padlock opening."},
+    {"id": "c16", "from": "lerato",      "to": "payments",      "label": "Pays via instant EFT before order is placed",    "type": "data-flow",     "description": "DRAWN AS: arrow from Lerato's phone to Payments box. A card and lightning bolt on the arrow — instant. Business rule scrawled: 'Pay FIRST!'"},
+    {"id": "c17", "from": "payments",    "to": "notifications",  "label": "Payment confirmed — triggers confirmation flow", "type": "internal",      "description": "DRAWN AS: arrow. A green tick transferring to a bell icon."},
+    {"id": "c18", "from": "payments",    "to": "out_of_scope",  "label": "Farmer and driver payouts excluded from scope",  "type": "constraint",    "description": "DRAWN AS: thick dashed arrow with a big RED X at the end. 'NOT in this system' written beside it."},
+    {"id": "c19", "from": "feedback",    "to": "admin_dash",    "label": "Complaint data feeds admin review queue",        "type": "internal",      "description": "DRAWN AS: internal arrow. Complaint form icon."},
+    {"id": "c20", "from": "admin_dash",  "to": "reports",       "label": "Generates daily and weekly reports automatically","type": "internal",     "description": "DRAWN AS: arrow. Papers printing out. Clock icon for daily/weekly cycle."},
+    {"id": "c21", "from": "new_farmer",  "to": "admin_dash",    "label": "Applies to join — reviewed and approved",        "type": "data-flow",     "description": "DRAWN AS: eager stick figure with application form, arrow to Admin. Kabelo drawn approving with a stamp."},
+    {"id": "c22", "from": "biz_rules",   "to": "order_mgmt",    "label": "Enforces min value and payment-first rule",      "type": "constraint",    "description": "DRAWN AS: dashed red arrow. Ruler icon."},
+    {"id": "c23", "from": "biz_rules",   "to": "delivery",      "label": "Enforces capacity and zone restrictions",        "type": "constraint",    "description": "DRAWN AS: dashed red arrow. Stop sign icon."},
+    {"id": "c24", "from": "biz_rules",   "to": "feedback",      "label": "Enforces 24-hour complaint window",              "type": "constraint",    "description": "DRAWN AS: dashed red arrow. Clock icon."},
+    {"id": "c25", "from": "biz_rules",   "to": "product_cat",   "label": "Enforces farmer confirmation window",            "type": "constraint",    "description": "DRAWN AS: dashed red arrow. Hourglass icon."},
+    {"id": "c26", "from": "tension_stock",    "to": "thandi",   "label": "Causes stress and partial fulfilment",           "type": "tension",       "description": "DRAWN AS: jagged red arrow from the scribbled cloud to Thandi. Her expression is a worried frown."},
+    {"id": "c27", "from": "tension_stock",    "to": "order_mgmt","label": "Triggers partial order and wallet credit",       "type": "tension",       "description": "DRAWN AS: jagged red arrow into Order management box."},
+    {"id": "c28", "from": "tension_delay",    "to": "lerato",   "label": "Frustrates customer, risks complaint",           "type": "tension",       "description": "DRAWN AS: jagged red arrow to Lerato. She looks unhappy, clock in background."},
+    {"id": "c29", "from": "tension_delay",    "to": "sipho",    "label": "Puts pressure on driver",                        "type": "tension",       "description": "DRAWN AS: jagged red arrow to Sipho. Sweat drops drawn around him."},
+    {"id": "c30", "from": "tension_confirm",  "to": "thandi",   "label": "Creates time pressure on farmer",                "type": "tension",       "description": "DRAWN AS: jagged red arrow. Ticking clock drawn on the line."},
+    {"id": "c31", "from": "tension_capacity", "to": "sipho",    "label": "Overloads driver, forces redistribution",        "type": "tension",       "description": "DRAWN AS: jagged red arrow. Van sinking under boxes."}
+  ]
+}
